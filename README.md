@@ -84,6 +84,10 @@ Gains for varied search terms would usually be smaller.
 
 </details>
 
+**Load test:** 10,000 requests to fetch a product by id, 0% errors.
+
+![Load test](assets/load-10000.png)
+
 **Test coverage (JaCoCo):** Inventory 97%, Order 96%. Integration tests use a real MySQL database and a mocked Kafka sender.
 
 ## 🚀 Run it
