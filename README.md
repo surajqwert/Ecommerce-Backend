@@ -94,6 +94,10 @@ Gains for varied search terms would usually be smaller.
 
 ![Order coverage](assets/coverage-order.png)
 
+**Inventory service coverage report**
+
+![Inventory coverage](assets/coverage-inventory.png)
+
 ## 🚀 Run it
 
 You need Docker Desktop.
