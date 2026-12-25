@@ -90,6 +90,10 @@ Gains for varied search terms would usually be smaller.
 
 **Test coverage (JaCoCo):** Inventory 97%, Order 96%. Integration tests use a real MySQL database and a mocked Kafka sender.
 
+**Order service coverage report**
+
+![Order coverage](assets/coverage-order.png)
+
 ## 🚀 Run it
 
 You need Docker Desktop.
